@@ -1,0 +1,75 @@
+<html>
+<head>
+	<title>Newsletter Signup Form</title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+		}
+		.container {
+			width: 500px;
+			margin: 50px auto;
+			padding: 20px;
+			border: 1px solid #ddd;
+			border-radius: 10px;
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+		}
+		.form-group {
+			margin-bottom: 20px;
+		}
+		.label {
+			display: block;
+			margin-bottom: 10px;
+		}
+		.input {
+			width: 100%;
+			height: 40px;
+			padding: 10px;
+			border: 1px solid #ccc;
+			border-radius: 5px;
+		}
+		.button {
+			width: 100%;
+			height: 40px;
+			background-color: #4CAF50;
+			color: #fff;
+			padding: 10px;
+			border: none;
+			border-radius: 5px;
+			cursor: pointer;
+		}
+		.button:hover {
+			background-color: #3e8e41;
+		}
+	</style>
+</head>
+<body>
+	<div class="container">
+		<h2>Newsletter Signup Form</h2>
+		<form>
+			<div class="form-group">
+				<label class="label" for="name">Name:</label>
+				<input type="text" id="name" class="input" required>
+			</div>
+			<div class="form-group">
+				<label class="label" for="email">Email:</label>
+				<input type="email" id="email" class="input" required>
+			</div>
+			<div class="form-group">
+				<label class="label" for="phone">Phone:</label>
+				<input type="tel" id="phone" class="input">
+			</div>
+			<div class="form-group">
+				<label class="label" for="message">Message:</label>
+				<textarea id="message" class="input" rows="5"></textarea>
+			</div>
+			<button type="submit" class="button">Signup</button>
+		</form>
+	</div>
+	<div class="container">
+		<h2>Why Signup?</h2>
+		<p>By signing up to our newsletter, you will receive the latest news and updates from our company.</p>
+		<p>We will also send you exclusive promotions and discounts.</p>
+		<p>Don't miss out on our latest offers, signup today!</p>
+	</div>
+</body>
+</html>
